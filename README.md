@@ -1,16 +1,16 @@
-## Hi there 👋
+# Привет, я Fullstack Разработчик 👋
 
-<!--
-**kean13/kean13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Коротко о себе
 
-Here are some ideas to get you started:
+Меня зовут максим, мне 19 лет, я занимаюсь программированием с 13 лет и не собираюсь останавливаться. Начинал как Lua-Разработчик в игре Garry's Mod, но постепенно перешел на веб-разработку и самостоятельно изучил множество технологий. Долгое время занимался фрилансом, а после получил почти год коммерческого опыта на двух достаточно крупных проектах. Сейчас занимаюсь разработкой собственного продукта, но открыт к предложениям по работе и всегда буду рад пообщаться
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Мои скиллы
+
+<p>
+  <img src="https://skillicons.dev/icons?i=lua,html,css,js,ts,react,nextjs,tailwind,vite,figma,vscode,git,docker,linux,postman,nodejs,postgres,nest,prisma" />
+</p>
+
+## Контакты
+
+- Telegram — https://t.me/keaaaan
+- Email — keanworkmail@email.com
